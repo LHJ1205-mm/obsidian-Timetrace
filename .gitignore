@@ -1,0 +1,9 @@
+# 用户本地配置（包含个人目录路径，不入库）
+data.json
+
+# 临时预览文件
+preview.html
+
+# 系统文件
+.DS_Store
+Thumbs.db

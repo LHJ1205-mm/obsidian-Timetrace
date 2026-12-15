@@ -1,0 +1,9 @@
+{
+  "id": "diary-timeline",
+  "name": "Timetrace",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "把你的日记和笔记按日期铺成月历网格，格子里显示摘要，点击即看即写。",
+  "author": "lihuijuan",
+  "isDesktopOnly": false
+}
